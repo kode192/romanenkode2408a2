@@ -116,6 +116,6 @@ def api_training_logs():
     ).fetchall()
     conn.close()
     return jsonify([dict(r) for r in rows])
-
+#МОЙ КОНЕЦ КОДА ЭНДПОИНТЫ
 if __name__ == "__main__":
     app.run(host="127.0.0.1", port=5000, debug=True)
